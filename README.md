@@ -89,3 +89,5 @@ git rev-parse HEAD
 - [Page Object](https://playwright.dev/docs/pom)
 - [Спецификация API Testboard для лабораторной](https://testboard.avito.com/docs/swagger.json)
 - [Как сделать форк репозитория](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo)
+
+В практике по архитектуре тест пустой формы перенесен на Page Object и добавлен тест профиля с входом через API и фикстурой authedPage. Оба теста находятся в `tests/practice/login.spec.js`, проходят отдельно и три раза подряд в наборе. Данные аккаунта хранятся в локальном `.env`. Запуск - `npm test -- tests/practice`, повторная проверка - `npm test -- tests/practice --repeat-each=3`.
